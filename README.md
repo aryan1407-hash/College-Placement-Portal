@@ -116,26 +116,6 @@ Main.java
 
 ---
 
-# 📸 Project Preview
-
-| Home Page | Student Dashboard |
-|-----------|-------------------|
-| ![](screenshots/1_home_page.png) | ![](screenshots/4_student_dashboard.png) |
-
-| Student Registration | Student Login |
-|----------------------|---------------|
-| ![](screenshots/2_student_registration.png) | ![](screenshots/3_student_login.png) |
-
-| Companies | Apply for Job |
-|-----------|---------------|
-| ![](screenshots/5_view_companies.png) | ![](screenshots/6_apply_job.png) |
-
-| Application Status | Admin Dashboard |
-|--------------------|-----------------|
-| ![](screenshots/7_application_status.png) | ![](screenshots/9_admin_dashboard.png) |
-
----
-
 ## 📚 What I Learned
 
 Developing this project helped me strengthen my understanding of:
